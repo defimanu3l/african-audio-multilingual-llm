@@ -1,0 +1,17 @@
+streamlit
+torch
+torchvision 
+torchaudio
+transormers
+pandas
+numpy
+nltk
+g2p-en
+plotly
+gTTS
+streamlit-mic-recorder
+faster-whisper
+sentencepiece
+sacremoses
+ctranslate2
+huggingface-hub

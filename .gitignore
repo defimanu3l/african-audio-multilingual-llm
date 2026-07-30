@@ -1,0 +1,6 @@
+models/
+__pycache__/
+services/__pycache__/
+*.pyc
+*.mp3
+.env
